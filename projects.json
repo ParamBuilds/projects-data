@@ -1,20 +1,20 @@
 [
   {
+    "slug": "ngo-registration-system",
     "title": "NGO Registration System",
-    "description": "Full-stack form built with Lovable, Supabase, and Google Sheets sync",
-    "url": "https://your-ngo-site.pages.dev",
-    "image": "https://your-image-link.png"
+    "description": "Full NGO registration and member management system built using Lovable and Supabase.",
+    "category": "backend",
+    "techStack": ["Lovable", "React", "Supabase", "Tailwind"],
+    "liveUrl": "https://your-site.pages.dev",
+    "repoUrl": "https://github.com/ParamBuilds/ngo-project",
+    "features": ["Online registration", "Admin panel", "Google Sheets sync"]
   },
   {
-    "title": "AI Chat App",
-    "description": "Matrix-style AI chat UI built using Lovable and Replit",
-    "url": "https://your-ai-chat.pages.dev",
-    "image": "https://your-image-link.png"
-  },
-  {
+    "slug": "business-portfolio",
     "title": "Business Portfolio Website",
-    "description": "Corporate website built using Lovable.dev with Cloudflare deployment",
-    "url": "https://client-site.pages.dev",
-    "image": "https://your-image-link.png"
+    "description": "Corporate portfolio website built with Lovable and deployed on Cloudflare.",
+    "category": "frontend",
+    "techStack": ["Lovable", "React", "Tailwind", "Vite"],
+    "liveUrl": "https://client-site.pages.dev"
   }
 ]
